@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Totakeke - The King Returns</title>
+
+  <!-- favicon -->
+  <link rel="icon" type="image/png" href="images/logototakeke.png">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+
+<body class="dark-theme">
+
+    <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+    <!-- Logo -->
+    <a href="#" class="nav-logo">
+      <img src="images/logototakeke1.png" alt="Totakeke Logo">
+    </a>
+
+    <!-- Links -->
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#mission">About Us</a></li>
+      <li><a href="#evolution">How to Buy</a></li>
+      <li><a href="#social">Social</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+  <!-- HERO -->
+<header id="hero" class="hero-section">
+
+  <!-- Vídeo de fundo -->
+
+  <!-- Overlay escura -->
+
+
+  <!-- Conteúdo principal -->
+  <div class="hero-content">
+   <!--<img src="/images/the-king-returns.png" alt="">
+    <p>The true dark shib is back to reclaim his throne.</p>-->
+    <a href="http://app.uniswap.org/explore/tokens/ethereum/0x05379c8674cfbca19fcd000ce80a45d31d5d203a" class="btn-primary" target="_blank">Buy Totakeke</a>
+  </div>
+</header>
+<style>
+
+.hero-section {
+  position: relative !important;
+  width: 100% !important;
+  height: 100vh !important; /* ocupa a tela inteira */
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-end !important; /* joga o conteúdo pro final */
+  text-align: center !important;
+  overflow: hidden !important;
+  padding-bottom: 40px !important; /* espaço da borda inferior */
+}
+
+.hero-content {
+  position: relative !important;
+  z-index: 2 !important;
+  color: #fff !important;
+}
+
+
+/* vídeo de fundo */
+.hero-section .hero-bg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* cobre toda a área sem distorcer */
+  object-position: center;
+  z-index: 0;
+}
+
+/* overlay */
+.hero-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.65);
+  z-index: 1;
+}
+
+/* conteúdo */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+}
+
+/* esconde a imagem no mobile */
+@media (max-width: 768px) {
+  .hero-content img {
+    display: none !important;
+  }
+}
+
+</style>
+
+
+
+<!--  <div class="carousel">
+    <div class="carousel-track">
+      <img src="images/whilefud.png" alt="Whalefud">
+      <img src="images/dogecoinrise.png" alt="Dogecoinrise">
+      <img src="images/brother1.png" alt="Brother1">
+      <img src="images/alchemist.png" alt="Alchemist">
+      <img src="images/jeff.png" alt="Jeff Kirdeikin">
+      <img src="images/mario.png" alt="Mario Nawfal">
+      <img src="images/upbit.png" alt="Upbit">
+
+      <img src="images/whilefud.png" alt="Whalefud">
+      <img src="images/dogecoinrise.png" alt="Dogecoinrise">
+      <img src="images/brother1.png" alt="Brother1">
+      <img src="images/alchemist.png" alt="Alchemist">
+      <img src="images/jeff.png" alt="Jeff Kirdeikin">
+      <img src="images/mario.png" alt="Mario Nawfal">
+      <img src="images/upbit.png" alt="Upbit">
+    </div>
+  </div>-->
+
+
+
+  <!-- MISSION & VISION -->
+<section id="mission" class="mission-section">
+
+  <!-- Vídeo de fundo -->
+
+  <!-- Overlay para contraste -->
+  <div class="overlay"></div>
+
+  <!-- Conteúdo -->
+  <div class="mission-content">
+    <h2>About Us</h2>
+    <p>
+      Totakeke <br>
+      The first male Dark Shiba on Eth <br>
+      Not angry — just disappointed. <br>
+      Not sad — just resigned. <br>
+      Not DOGE… but DOGE if he went noir. <br>
+      Ethereum’s 2026 meme meta is clear: Black Shiba Inus win. <br>
+      Totakeke, the Dark King completes the trio — the final black dog. <br>
+      The next dark wave starts here. <br>
+      Welcome to $Totakeke.
+    </p>
+  </div>
+</section>
+<style>
+  .mission-section {
+  position: relative;
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+
+/* Overlay escura */
+.mission-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.65);
+  z-index: 1;
+}
+
+/* Conteúdo */
+.mission-content {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+}
+
+.mission-content h2 {
+  font-size: 5rem;
+  color: var(--gold);
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  text-shadow: 0 0 15px rgba(241,195,103,0.6);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+.mission-content p {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: 1.6rem;
+  line-height: 1.8;
+  color: #EEC266;
+  background: rgba(0,0,0,0.35);
+  padding: 30px 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(241,195,103,0.4);
+}
+
+</style>
+
+<!--     <div class="carousel">
+    <div class="carousel-track">
+      <img src="images/uniswap.png" alt="Whalefud">
+      <img src="images/poloniex.png" alt="Dogecoinrise">
+      <img src="images/coinmun.png" alt="Brother1">
+      <img src="images/coinmcap.png" alt="Alchemist">
+      <img src="images/coingecko.png" alt="Jeff Kirdeikin">
+      <img src="images/dextools.png" alt="Mario Nawfal">
+      <img src="images/dexscreener.png" alt="Upbit">
+
+  duplicado para loop infinito 
+            <img src="images/uniswap.png" alt="Whalefud">
+      <img src="images/poloniex.png" alt="Dogecoinrise">
+      <img src="images/coinmun.png" alt="Brother1">
+      <img src="images/coinmcap.png" alt="Alchemist">
+      <img src="images/coingecko.png" alt="Jeff Kirdeikin">
+      <img src="images/dextools.png" alt="Mario Nawfal">
+      <img src="images/dexscreener.png" alt="Upbit">
+    </div>
+  </div>
+</section>
+-->
+
+
+
+
+  <!-- EVOLUTION -->
+  <section id="evolution" class="evolution-section">
+
+  <!-- Vídeo de fundo -->
+
+
+  <!-- Overlay escura -->
+  <div class="overlay"></div>
+
+  <!-- Conteúdo -->
+  <div class="evolution-content">
+    <h2>How to Buy</h2>
+    <div class="evolution-timeline">
+
+      <div class="evo-item">
+        <div class="evo-circle"></div>
+        <div class="evo-content">
+          <h3>Create a Wallet</h3>
+          <p>Download Metamask or your wallet of choice from the app store or google play store for free. Desktop users, download the google chrome extension by going to metamask.io.</p>
+        </div>
+      </div>
+
+      <div class="evo-item">
+        <div class="evo-circle"></div>
+        <div class="evo-content">
+          <h3>Get Some ETH</h3>
+          <p>Have ETH in your wallet to switch to $TOTAKEKE. If you don’t have any ETH, you can buy directly on metamask, transfer from another wallet, or buy on another exchange and send it to your wallet.</p>
+        </div>
+      </div>
+
+      <div class="evo-item">
+        <div class="evo-circle"></div>
+        <div class="evo-content">
+          <h3>Go to Uniswap</h3>
+          <p>Connect to Uniswap. Go to app.uniswap.org in google chrome or on the browser inside your Metamask app. Connect your wallet. Paste the $TOTAKEKE token address into Uniswap, select $TOTAKEKE, and confirm. When Metamask prompts you for a wallet signature, sign.</p>
+        </div>
+      </div>
+
+      <div class="evo-item">
+        <div class="evo-circle"></div>
+        <div class="evo-content">
+          <h3>Switch ETH for $TOTAKEKE</h3>
+          <p>Switch ETH for $TOTAKEKE. Be part of our community!</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<style>
+  .evolution-section {
+  position: relative;
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Vídeo cobrindo toda a seção */
+.evolution-section .evolution-bg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* Overlay escura */
+.evolution-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.65);
+  z-index: 1;
+}
+
+/* Conteúdo */
+.evolution-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+}
+
+.evolution-content h2 {
+  font-size: 5rem;
+  color: var(--gold);
+  margin-bottom: 80px;
+  text-transform: uppercase;
+  text-shadow: 0 0 20px rgba(241,195,103,0.7);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+</style>
+
+  <!-- SOCIAL MEDIA -->
+  <footer id="social" class="social-section">
+    <h2>Connect With Us</h2>
+    <ul>
+      <li><a href="https://x.com/Totakeke_X" target="_blank"><img src="images/x.svg" alt="Twitter"></a></li>
+      <li><a href="https://t.me/totakekeeth" target="_blank"><img src="images/telegram.svg" alt="Telegram"></a></li>
+      <li><a href="https://dexscreener.com/ethereum/0x05379c8674cfbca19fcd000ce80a45d31d5d203a" target="_blank"><img src="images/dex.svg" alt="Dexscreener"></a></li>
+      <li><a href="https://www.dextools.io/app/en/ether/pair-explorer/0xf06469245873788446bcb32818717ac4cb1804d4" target="_blank"><img src="images/dextools.svg" alt="Dextools"></a></li>
+    </ul>
+  </footer>
+<style>
+
+    @font-face {
+  font-family: "TuskerGrotesk";
+  src:url("font/TuskerGrotesk-4700Bold.ttf") format("truetype");
+  font-weight: 700;   /* como é Bold */
+  font-style: normal;
+}
+
+    /* ================================
+   Global Theme
+================================= */
+:root {
+  --dark-bg: #0a0b10;       /* fundo preto-azulado */
+  --dark-bg-alt: #141620;   /* secundário */
+  --gold: #f5c542;          /* ouro coroa */
+  --text-light: #f0f0f0;
+  --text-muted: #aaa;
+  --accent: #c99b2d;        /* dourado mais profundo */
+}
+
+/* ================================
+   Navbar responsiva
+================================ */
+@media (max-width: 900px) {
+  .nav-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  /* Logo menor */
+  .nav-logo img {
+    height: 60px;
+  }
+
+  /* Links empilhados e escondidos por padrão */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 220px;
+  
+    border-left: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    padding: 20px;
+    gap: 15px;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+
+  /* Botão hamburguer visível apenas no mobile */
+  .nav-toggle {
+    display: block;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    color: var(--gold);
+    cursor: pointer;
+  }
+}
+
+/* Esconde o toggle no desktop */
+.nav-toggle {
+  display: none;
+}
+
+/* Só mostra em telas pequenas */
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: block;
+  }
+}
+@media (max-width: 900px) {
+  .nav-logo img {
+    width: 150px !important;
+    height: auto !important;
+  }
+}
+
+
+/* ================================
+   Hero responsivo
+================================ */
+@media (max-width: 768px) {
+  .hero-content img {
+    max-width: 90%;
+
+  }
+
+  .hero-content p {
+    font-size: 3rem !important;
+    margin-top: -70% !important;
+    font-family: "TuskerGrotesk", sans-serif !important;
+  }
+
+  .btn-primary {
+    font-size: 1.2rem;
+    padding: 12px 24px !important;
+    margin-top: -10% !important;
+    font-family: "TuskerGrotesk", sans-serif !important;
+  }
+}
+
+
+
+body.dark-theme {
+  margin: 0;
+  font-family: "TuskerGrotesk", sans-serif;
+  font-size: 30px;
+  background: var(--dark-bg);
+  color: var(--text-light);
+  line-height: 1.6;
+  overflow-x: hidden;
+  color: #EECA4D;      /* cor de preenchimento */
+     
+}
+
+/* Utility buttons */
+.btn-primary {
+    font-family: "Bangers", sans-serif;
+    font-size: 40px;
+    margin-top: 90px;
+  display: inline-block;
+  padding: 20px 45px;
+  background: #ffc70d;
+  color: #6C4100;
+  font-weight: 500;
+  border-radius: 40px;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px var(--gold);
+}
+
+/* ================================
+   NAVBAR PREMIUM
+================================= */
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background: rgba(10, 11, 16, 0.95); /* fundo dark translúcido */
+  border-bottom: 2px solid var(--gold);
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+  padding: 15px 0; /* dá respiro */
+  box-shadow: 0 2px 20px rgba(0,0,0,0.6);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column; /* empilha logo + links */
+  align-items: center;
+  text-align: center;
+}
+
+/* Logo estilizada */
+.nav-logo img {
+  height: 120px;
+  width: auto;
+  margin-bottom: 12px;
+  transition: transform .3s ease, filter .3s ease;
+}
+.nav-logo img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 12px var(--gold));
+}
+
+.swap-section {
+  position: relative;
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+  min-height: 100vh; /* ocupa tela inteira */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Vídeo no fundo */
+.swap-section .swap-bg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* cobre tudo */
+  z-index: 0;
+}
+
+/* Overlay */
+.swap-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6); /* deixa escuro */
+  z-index: 1;
+}
+
+/* Conteúdo por cima */
+.swap-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.swap-content img {
+  max-width: 250px;
+  margin-bottom: 20px;
+}
+
+.swap-content p {
+  font-size: 2rem;
+  color: #EEC266;
+  margin-bottom: 40px;
+}
+
+/* Box do Uniswap */
+.swap-box {
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(241,195,103,0.3);
+}
+
+/* Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.7rem;
+  letter-spacing: 1px;
+  transition: color 0.3s, text-shadow 0.3s;
+  padding: 5px 10px;
+}
+.nav-links li a:hover {
+  color: var(--gold);
+  text-shadow: 0 0 10px var(--gold);
+}
+
+/* Responsivo (menu colapsado) */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* depois podemos trocar por um menu mobile */
+  }
+}
+@media (max-width: 768px) {
+  .navbar {
+    height: 80px; /* depois podemos trocar por um menu mobile */
+  }
+}
+
+/* ================================
+   Hero Section
+================================= */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  padding-top: 100px;
+  background: url("images/hero-bg.png") center center / cover no-repeat;
+}
+
+/* no mobile troca o background */
+@media (max-width: 768px) {
+  .hero-section {
+    background: url("images/hero-bg-mobile.png") center center / cover no-repeat !important;
+  }
+}
+
+
+.hero-king {
+  max-width: 280px;   /* largura máxima */
+  width: 40%;         /* proporcional à tela */
+  height: auto;       /* mantém proporção */
+  margin-bottom: 20px;
+}
+
+
+/* Vídeo ocupa toda a tela */
+
+/* Overlay escuro para legibilidade */
+#heroVideo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   /* mostra o vídeo todo */
+  background: #000;      /* bordas pretas caso a proporção não bata */
+  z-index: 0;
+}
+.hero-title {
+  max-width: 800px;   /* controla o tamanho máximo */
+  width: 90%;         /* responsivo */
+  height: auto;
+  margin-top: 100px !important;
+  margin: 30px auto -20px; /* sobe a imagem e dá espaço embaixo */
+  display: block;
+}
+
+
+
+
+/* Conteúdo por cima do vídeo */
+.hero-content {
+  position: relative;
+  z-index: 2; 
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 8rem;
+  background: linear-gradient(90deg, var(--gold), #fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  -webkit-text-stroke: 3px #000; /* borda preta */
+  text-stroke: 3px #000;         /* fallback */
+
+  margin-top: -40px;  /* sobe o texto */
+  line-height: 1;     /* deixa mais compacto */
+  font-weight: 900;
+}
+
+.hero-content img {
+    transition: transform 0.6s ease-out, filter 0.6s ease-out;
+  display: inline-block;
+  max-width: 80%;
+}
+
+.hero-content img:hover {
+    transform: scale(1.03);
+  filter: drop-shadow(0 0 8px var(--gold)) 
+          drop-shadow(0 0 16px rgba(241,195,103,0.6)) 
+          drop-shadow(0 0 32px rgba(241,195,103,0.3));
+}
+
+
+.hero-content p {
+  font-family: "Bangers", sans-serif;
+  font-size: 3rem;
+  margin-top: -50px;   /* cola no título */
+  margin-bottom: 0;
+  color: #EECA4D;      /* cor de preenchimento */
+  line-height: 1.1;
+
+  -webkit-text-stroke: 1.5px #6C4100; /* borda marrom */
+  text-stroke: 2px #6C4100;         /* fallback */
+}
+
+
+/* Hero animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+@keyframes crown-shine {
+  0% { filter: drop-shadow(0 0 0px transparent); }
+  50% { filter: drop-shadow(0 0 15px var(--gold)); }
+  100% { filter: drop-shadow(0 0 0px transparent); }
+}
+
+/* ================================
+   Swap Section
+================================= */
+.swap-section img {
+  max-width: 700px;  /* controla a largura máxima */
+  width: 50%;        /* responsivo */
+  height: auto;      /* mantém proporção */
+  margin: 50px auto; /* centraliza */
+  display: block;
+}
+
+.swap-section {
+  padding: 100px 20px;
+  text-align: center;
+  background: var(--dark-bg-alt);
+}
+.swap-box {
+  max-width: 800px;
+  margin: 30px auto;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(245,197,66,.2);
+}
+
+/* ================================
+   Owner Section
+================================= */
+/* Seção */
+.owner-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.owner-section h2 {
+  color: var(--gold);
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.owner-section p {
+  color: #EECA3D;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.owner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 colunas grandes */
+  gap: 40px;
+  max-width: 1900px;  /* pode expandir quase tela cheia */
+  margin: 0 auto;
+}
+
+.owner-grid img {
+  width: 100%;
+  height: auto;
+  max-width: 900px;   /* até 3x maior */
+  margin: 0 auto;
+  border: 6px solid var(--gold);
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(245, 195, 103, 0.25);
+  transition: transform 0.6s ease, filter 0.6s ease;
+  cursor: pointer;
+}
+
+.owner-grid img:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 15px var(--gold))
+          drop-shadow(0 0 35px rgba(241, 195, 103, 0.7));
+}
+
+/* Responsivo */
+@media (max-width: 1200px) {
+  .owner-grid {
+    grid-template-columns: 1fr; /* 1 por linha em telas menores */
+  }
+}
+
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .owner-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 500px) {
+  .owner-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+ /* Seção Owner */
+.owner-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.owner-section img:first-child {
+  max-width: 500px;
+  width: 80%;
+  height: auto;
+  margin: 0 auto 30px;
+  display: block;
+}
+
+.owner-section p {
+  color: #EECA3D;
+  margin-bottom: 40px;
+  font-size: 1.8rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Grid das imagens */
+.owner-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colunas no desktop */
+  gap: 30px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.owner-grid img {
+  width: 100%;
+  height: auto;
+  border: 4px solid var(--gold);
+  border-radius: 20px;
+  transition: transform .4s ease, filter .4s ease;
+  cursor: pointer;
+}
+
+.owner-grid img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 15px var(--gold));
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+  .owner-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 por linha em telas médias */
+  }
+}
+
+@media (max-width: 700px) {
+  .owner-grid {
+    grid-template-columns: 1fr; /* 1 por linha no mobile */
+  }
+
+  .owner-section p {
+    font-size: 1.4rem; /* texto menor */
+    padding: 0 10px;
+  }
+}
+/* Mission desktop (default) */
+section#mission.mission-section h2 {
+  font-size: 6rem;
+  color: var(--gold);
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px rgba(241,195,103,0.7);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+section#mission.mission-section p {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-size: 2rem;
+  line-height: 2;
+  color: #F1C367;
+  font-family: "TuskerGrotesk", sans-serif;
+  font-weight: 500;
+  text-shadow: 0 0 8px rgba(0,0,0,0.6);
+  background: rgba(0,0,0,0.35);
+  padding: 40px 50px;
+  border-radius: 25px;
+  border: 3px solid rgba(241,195,103,0.4);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  section#mission.mission-section h2 {
+    font-size: 4rem !important;
+  }
+  section#mission.mission-section p {
+    font-size: 1.6rem !important;
+    line-height: 1.8;
+    padding: 30px 35px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  section#mission.mission-section {
+    padding: 60px 15px;
+  }
+  section#mission.mission-section h2 {
+    font-size: 2.5rem !important;
+    letter-spacing: 2px;
+  }
+  section#mission.mission-section p {
+    font-size: 1.2rem !important;
+    line-height: 1.6;
+    padding: 20px;
+    border-radius: 15px;
+  }
+}
+/* ================================
+   Roadmap Responsivo
+================================ */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  section#roadmap.roadmap-section h2 {
+    font-size: 3.5rem !important;
+  }
+
+  section#roadmap .roadmap-grid {
+    grid-template-columns: 1fr !important; /* vira 1 coluna */
+    gap: 30px !important;
+  }
+
+  section#roadmap .roadmap-text {
+    text-align: center !important;
+    padding: 25px !important;
+  }
+
+  section#roadmap .roadmap-text h3 {
+    font-size: 1.6rem !important;
+  }
+
+  section#roadmap .roadmap-text ul li {
+    font-size: 1.1rem !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  section#roadmap.roadmap-section {
+    padding: 60px 15px !important;
+  }
+
+  section#roadmap.roadmap-section h2 {
+    font-size: 2.5rem !important;
+    letter-spacing: 2px !important;
+    margin-bottom: 40px !important;
+  }
+
+  section#roadmap .roadmap-text {
+    padding: 20px !important;
+  }
+
+  section#roadmap .roadmap-text h3 {
+    font-size: 1.3rem !important;
+  }
+
+  section#roadmap .roadmap-text ul li {
+    font-size: 1rem !important;
+    line-height: 1.4 !important;
+  }
+
+  section#roadmap .roadmap-final {
+    font-size: 1.1rem !important;
+    padding: 0 10px !important;
+  }
+}
+
+
+
+/* ================================
+   Supporters
+================================= */
+.supporters-section {
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.supporters-section h2 {
+  color: var(--gold);
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-align: center;
+  z-index: 2;
+  position: relative;
+}
+
+.supporters-section img { 
+    max-width: 600px;   /* controla o tamanho máximo */
+  width: 80%;         /* proporcional à tela */
+  height: auto;
+  margin: 0 auto 30px; /* centraliza e dá espaço embaixo */
+  display: block;
+}
+
+/* Container do carrossel */
+.carousel {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* Linha de logos */
+.carousel-track {
+  display: flex;
+  gap: 60px;
+  animation: scroll 25s linear infinite;
+}
+
+.carousel-track img {
+  height: 80px;
+  width: auto;
+  filter: grayscale(1) brightness(0.8);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.carousel-track img:hover {
+  filter: grayscale(0) brightness(1.1) drop-shadow(0 0 10px var(--gold));
+  transform: scale(1.1);
+}
+
+/* Animação infinita */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.supporters-section ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+}
+.supporters-section li img {
+  width: 120px;
+  filter: grayscale(1) brightness(.8);
+  transition: all .3s ease;
+}
+.supporters-section li img:hover {
+  filter: grayscale(0) brightness(1.2) drop-shadow(0 0 10px var(--gold));
+}
+
+/* ================================
+   Mission & Roadmap
+================================= */
+.mission-section,
+.roadmap-section,
+.evolution-section,
+.tokenomics-section,
+.anthem-section {
+  padding: 30px 20px;
+  text-align: center;
+}
+.tokenomics-section li a {
+  color: var(--gold);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.8rem;
+  border: 2px solid var(--gold);
+  padding: 8px 16px;
+  border-radius: 10px;
+  transition: all .4s ease;
+  display: inline-block;
+  background: rgba(0,0,0,0.4);
+  text-shadow: 0 0 6px rgba(0,0,0,0.6);
+}
+
+.tokenomics-section li a:hover {
+  background: var(--gold);
+  color: #000;
+  box-shadow: 0 0 20px rgba(241,195,103,0.6);
+  transform: scale(1.05);
+}
+
+.mission-section h2,
+.roadmap-section h2,
+.evolution-section h2,
+.tokenomics-section h2,
+.anthem-section h2 {
+  font-size: 8rem;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+/* Seção Evolution */
+.evolution-section {
+  padding: 100px 20px;
+  background: var(--dark-bg-alt);
+  text-align: center;
+  border-top: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
+
+.evolution-section h2 {
+  font-size: 5rem;
+  color: var(--gold);
+  margin-bottom: 80px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(241,195,103,0.7);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+/* Timeline principal */
+.evolution-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 40px;
+  border-left: 3px solid var(--gold);
+}
+
+/* Cada marco */
+.evo-item {
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.evo-circle {
+  position: absolute;
+  left: -20px;
+  top: 5px;
+  width: 25px;
+  height: 25px;
+  background: var(--gold);
+  border-radius: 50%;
+  box-shadow: 0 0 15px var(--gold);
+}
+
+.evo-content {
+  background: rgba(0,0,0,0.35);
+  border: 2px solid rgba(241,195,103,0.5);
+  border-radius: 15px;
+  padding: 20px 30px;
+  text-align: left;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+.evo-content:hover {
+  transform: translateX(10px);
+  box-shadow: 0 0 25px rgba(241,195,103,0.5);
+}
+
+.evo-content h3 {
+  color: var(--gold);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.evo-content p {
+  font-size: 1.3rem;
+  color: #EEC266;
+  line-height: 1.6;
+}
+
+/* ========================
+   Responsividade
+======================== */
+@media (max-width: 1024px) {
+  .evolution-section h2 {
+    font-size: 3.5rem;
+    margin-bottom: 50px;
+  }
+  .evolution-timeline {
+    max-width: 700px;
+    padding-left: 25px;
+  }
+  .evo-circle {
+    left: -15px;
+    width: 18px;
+    height: 18px;
+  }
+  .evo-content h3 {
+    font-size: 1.6rem;
+  }
+  .evo-content p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .evolution-section {
+    padding: 60px 15px;
+  }
+  .evolution-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+  }
+  .evolution-timeline {
+    border-left: 2px solid var(--gold);
+    padding-left: 20px;
+  }
+  .evo-circle {
+    left: -12px;
+    width: 14px;
+    height: 14px;
+  }
+  .evo-content {
+    padding: 15px 20px;
+    text-align: center;
+  }
+  .evo-content h3 {
+    font-size: 1.3rem;
+  }
+  .evo-content p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+}
+
+
+.mission-section {
+  padding: 120px 20px;
+  background: var(--dark-bg-alt);
+  text-align: center;
+  border-top: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+  position: relative;
+}
+
+.mission-section h2 {
+  font-size: 6rem; /* título bem grande */
+  color: var(--gold);
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px rgba(241,195,103,0.7);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+.mission-section p {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-size: 3rem;        /* maior impacto */
+  line-height: 2.2;       /* mais espaçamento entre linhas */
+  color: #F1C367;
+  font-family: "TuskerGrotesk", sans-serif;
+  font-weight: 500;
+  text-shadow: 0 0 8px rgba(0,0,0,0.6);
+  background: rgba(0,0,0,0.35);
+  padding: 40px 50px;
+  border-radius: 25px;
+  border: 3px solid rgba(241,195,103,0.4);
+  transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.mission-section p:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 40px rgba(241,195,103,0.5);
+}
+
+/* detalhe luminoso no topo */
+.mission-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+
+.roadmap-section h2 {
+  font-size: 8rem !important;
+}
+
+
+/* Roadmap Image */
+.roadmap-section img,
+.evolution-section img {
+  max-width: 900px;
+  width: 100%;
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(245,197,66,.3);
+}
+
+.roadmap-section {
+  padding: 100px 40px;
+  background: #0A0B10;
+  text-align: center;
+}
+
+.roadmap-section h2 {
+  color: var(--gold);
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+}
+
+/* Grid das fases */
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 colunas lado a lado */
+  gap: 40px 60px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Texto das fases */
+.roadmap-text {
+  background: rgba(0, 0, 0, 0.4);
+  border: 2px solid var(--gold);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: left;
+  box-shadow: 0 0 20px rgba(241,195,103,0.2);
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.roadmap-text:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(241,195,103,0.5);
+}
+
+.roadmap-text h3 {
+  color: var(--gold);
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.roadmap-text ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.roadmap-text ul li {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: var(--text-light);
+}
+
+/* Final mission */
+.roadmap-final {
+  margin-top: 60px;
+  font-size: 1.4rem;
+  color: #EEC266;
+  font-weight: bold;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .roadmap-grid {
+    grid-template-columns: 1fr; /* só 1 coluna no celular */
+  }
+  .roadmap-text {
+    text-align: center;
+  }
+}
+
+/* ================================
+   Tokenomics
+================================= */
+.tokenomics-section {
+  padding: 120px 20px;
+  background: var(--dark-bg-alt);
+  text-align: center;
+  border-top: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
+
+.tokenomics-section h2 {
+  font-size: 6rem;
+  color: var(--gold);
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(241,195,103,0.7);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+/* Lista geral */
+.tokenomics-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 800px;
+}
+
+/* Anthem Section */
+.anthem-section {
+  padding: 100px 20px;
+  background: var(--dark-bg-alt);
+  text-align: center;
+  border-top: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
+
+.anthem-section h2 {
+  font-size: 5rem;
+  color: var(--gold);
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  text-shadow: 0 0 15px rgba(241,195,103,0.6);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+/* Player de áudio */
+.anthem-section audio {
+  margin: 20px auto 40px;
+  display: block;
+  width: 100%;
+  max-width: 500px; /* não cresce demais */
+  border: 2px solid var(--gold);
+  border-radius: 10px;
+  background: rgba(0,0,0,0.4);
+}
+
+/* Player de vídeo */
+.anthem-section video {
+  width: 100%;
+  max-width: 900px;
+  height: auto; /* mantém proporção */
+  margin: 0 auto;
+  display: block;
+  border: 2px solid var(--gold);
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(241,195,103,0.3);
+}
+
+/* Responsivo tablet */
+@media (max-width: 1024px) {
+  .anthem-section h2 {
+    font-size: 3.5rem;
+  }
+  .anthem-section audio {
+    max-width: 400px;
+  }
+  .anthem-section video {
+    max-width: 700px;
+  }
+}
+
+/* Responsivo mobile */
+@media (max-width: 600px) {
+  .anthem-section {
+    padding: 60px 15px;
+  }
+  .anthem-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+  }
+  .anthem-section audio {
+    max-width: 100%;
+  }
+  .anthem-section video {
+    max-width: 100%;
+  }
+}
+
+
+/* Cada item */
+.tokenomics-section li {
+  background: rgba(0,0,0,0.35);
+  border: 2px solid rgba(241,195,103,0.5);
+  border-radius: 20px;
+  padding: 25px 30px;
+  font-size: 2rem;
+  color: #EEC266;
+  font-family: "TuskerGrotesk", sans-serif;
+  font-weight: 500;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+/* Destaque no <strong> */
+.tokenomics-section li strong {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* Hover premium */
+.tokenomics-section li:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(241,195,103,0.5);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .tokenomics-section h2 {
+    font-size: 4rem;
+  }
+  .tokenomics-section li {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+}
+
+
+.evolution-section {
+  padding: 120px 20px;
+  background: var(--dark-bg-alt);
+  text-align: center;
+  border-top: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
+
+.evolution-section h2 {
+  font-size: 5rem;
+  color: var(--gold);
+  margin-bottom: 80px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(241,195,103,0.7);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+/* Linha vertical */
+.evolution-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 40px;
+  border-left: 3px solid var(--gold);
+}
+
+/* Cada marco */
+.evo-item {
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.evo-circle {
+  position: absolute;
+  left: -20px;
+  top: 5px;
+  width: 25px;
+  height: 25px;
+  background: var(--gold);
+  border-radius: 50%;
+  box-shadow: 0 0 15px var(--gold);
+}
+
+.evo-content {
+  background: rgba(0,0,0,0.35);
+  border: 2px solid rgba(241,195,103,0.5);
+  border-radius: 15px;
+  padding: 20px 30px;
+  text-align: left;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.evo-content h3 {
+  color: var(--gold);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.evo-content p {
+  font-size: 1.3rem;
+  color: #EEC266;
+  line-height: 1.6;
+}
+
+.evo-content:hover {
+  transform: translateX(10px);
+  box-shadow: 0 0 25px rgba(241,195,103,0.5);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .evolution-timeline {
+    padding-left: 20px;
+  }
+  .evo-content {
+    text-align: center;
+  }
+}
+
+/* ================================
+   Anthem
+================================= */
+.anthem-section audio,
+.anthem-section video {
+  margin: 20px auto;
+  display: block;
+  border-radius: 10px;
+  border: 2px solid var(--gold);
+}
+
+.game-section {
+  padding: 120px 20px;
+  background: var(--dark-bg-alt);
+  text-align: center;
+  border-top: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
+
+.game-section h2 {
+  font-size: 5rem;
+  color: var(--gold);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  text-shadow: 0 0 15px rgba(241,195,103,0.6);
+  font-family: "TuskerGrotesk", sans-serif;
+}
+
+.game-section p {
+  font-size: 1.6rem;
+  color: #EEC266;
+  margin-bottom: 40px;
+}
+
+.game-frame {
+  max-width: 1200px;
+  margin: 0 auto;
+  border: 3px solid var(--gold);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(241,195,103,0.4);
+}
+
+
+/* ================================
+   Footer / Social
+================================= */
+.social-section {
+  padding: 60px 20px;
+  background: #000;
+  text-align: center;
+}
+.social-section ul {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+}
+.social-section li img {
+  width: 40px;
+  transition: transform .3s ease, filter .3s ease;
+}
+.social-section li img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 10px var(--gold));
+}
+.social-section ul li:last-child img {
+  filter: brightness(0) invert(1); /* fica branco fixo */
+}
+
+.social-section ul li:last-child img:hover {
+  transform: scale(1.2);
+  filter: brightness(0) invert(1) drop-shadow(0 0 10px var(--gold));
+}
+
+
+
+/* ================================
+   Responsive
+================================= */
+@media (max-width: 768px) {
+  .hero-content h1 { font-size: 2.5rem; }
+  .btn-primary { padding: 12px 24px; font-size: 0.9rem; }
+  .supporters-section li img { width: 90px; }
+}
+/* Fade-in inicial */
+.fade-section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+.fade-section.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+</style>
+<script>
+    // ===============================
+// Scroll Fade-in Animation
+// ===============================
+const faders = document.querySelectorAll("section, header, footer");
+
+const appearOptions = {
+  threshold: 0.15,
+  rootMargin: "0px 0px -50px 0px"
+};
+
+const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add("appear");
+    appearOnScroll.unobserve(entry.target);
+  });
+}, appearOptions);
+
+faders.forEach(fader => {
+  fader.classList.add("fade-section");
+  appearOnScroll.observe(fader);
+});
+
+// ===============================
+// Parallax Hero
+// ===============================
+window.addEventListener("scroll", () => {
+  const scrollY = window.scrollY;
+  const king = document.querySelector(".hero-king");
+  const crown = document.querySelector(".hero-crown");
+
+  if (king) king.style.transform = `translateY(${scrollY * 0.2}px)`;
+  if (crown) crown.style.transform = `translate(-50%, ${scrollY * 0.15}px) rotate(-10deg)`;
+});
+
+// ===============================
+// Glow Pulse Effect
+// ===============================
+function addGlowEffect() {
+  document.querySelectorAll(".glow").forEach(el => {
+    el.style.transition = "box-shadow 0.5s ease";
+    setInterval(() => {
+      el.style.boxShadow = `0 0 20px ${getRandomGlow()}, 0 0 40px ${getRandomGlow()}`;
+      setTimeout(() => { el.style.boxShadow = "none"; }, 500);
+    }, 3000);
+  });
+}
+
+function getRandomGlow() {
+  const colors = ["#f5c542", "#ffd700", "#ffb400"];
+  return colors[Math.floor(Math.random() * colors.length)];
+}
+
+addGlowEffect();
+
+
+  const navToggle = document.createElement("button");
+  navToggle.className = "nav-toggle";
+  navToggle.textContent = "☰";
+  document.querySelector(".nav-container").prepend(navToggle);
+
+  const navLinks = document.querySelector(".nav-links");
+  navToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+  });
+
+
+
+</script>
+</body>
+</html>
